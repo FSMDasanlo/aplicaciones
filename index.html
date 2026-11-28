@@ -21,13 +21,24 @@
     }
     header {
       text-align: center;
-      padding: 2rem;
-      background: linear-gradient(45deg, #28a745, #004d4d);
+      padding: 2rem 1rem;
+      background:
+        radial-gradient(circle at 15% 30%, rgba(196, 255, 220, 0.22) 0 2px, transparent 3px),
+        radial-gradient(circle at 80% 65%, rgba(196, 255, 220, 0.16) 0 2px, transparent 3px),
+        radial-gradient(ellipse at 75% 0%, rgba(114, 230, 160, 0.14), transparent 45%),
+        linear-gradient(110deg, #063d35, #0b7650);
       color: white;
     }
-    h1 {
+    header h1 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
       margin: 0;
-      font-size: 2.5rem;
+      font-size: clamp(1.55rem, 4vw, 2.5rem);
+      line-height: 1.2;
+    }
+    header h1 img {
+      flex-shrink: 0;
     }
     .grid {
       display: grid;
@@ -219,7 +230,7 @@
 <body>
   <header>
     <h1>    
-	<img src="img/yo.png" alt="Icono" style="height: 60px; vertical-align: middle; margin-right: 10px;">Mis aplicaciones	
+	<img src="img/yo.png" alt="Icono" style="height: 60px; vertical-align: middle; margin-right: 10px;">Mi universo digital
 	</h1>
   </header>
 
